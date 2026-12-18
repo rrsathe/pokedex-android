@@ -78,3 +78,15 @@ __pycache__/
 *.pyc
 .worktreeinclude
 .idecli
+
+# Pokédex project & release signing exclusions
+.cache/
+*/build/
+**/build/
+keystore/
+*.jks
+*.keystore
+keystore.properties
+release/
+*.apk
+*.aab

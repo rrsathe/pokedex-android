@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Top half of Pokeball inside 66dp adaptive safe zone (radius 27 around center 54,54) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M27,54 A27,27 0 0,1 81,54 L65,54 A11,11 0 0,0 43,54 Z" />
+    <!-- Bottom half of Pokeball -->
+    <path
+        android:fillColor="#FFF2F2F5"
+        android:pathData="M81,54 A27,27 0 0,1 27,54 L43,54 A11,11 0 0,0 65,54 Z" />
+    <!-- Outer dark outline -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,27 A27,27 0 1,1 53.99,27 Z"
+        android:strokeColor="#FF17171B"
+        android:strokeWidth="3.5" />
+    <!-- Horizontal dark band -->
+    <path
+        android:fillColor="#FF17171B"
+        android:pathData="M27,51.75 L43,51.75 L43,56.25 L27,56.25 Z M65,51.75 L81,51.75 L81,56.25 L65,56.25 Z" />
+    <!-- Center ring -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,43 A11,11 0 1,1 53.99,43 Z"
+        android:strokeColor="#FF17171B"
+        android:strokeWidth="3.5" />
+    <!-- Coral center button -->
+    <path
+        android:fillColor="#FFEA5D60"
+        android:pathData="M54,48.5 A5.5,5.5 0 1,1 53.99,48.5 Z" />
+</vector>
