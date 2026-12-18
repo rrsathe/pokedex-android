@@ -1,6 +1,6 @@
 {
-  "phase": "phase-1",
-  "completed": ["phase-1"],
-  "pending": ["phase-2", "phase-3", "phase-4", "phase-5", "phase-6"],
-  "notes": "Installed Android SDK 36 into D:\\Android\\Sdk, configured Gradle 9.4.1 (D:\\.gradle) + AGP 9.1.0 + Kotlin 2.3.21, and verified :app:assembleDebug."
+  "phase": "phase-2",
+  "completed": ["phase-1", "phase-2"],
+  "pending": ["phase-3", "phase-4", "phase-5", "phase-6"],
+  "notes": "Seeded all 1,025 National Pokédex species and 18x18 type chart into app/src/main/assets/"
 }
